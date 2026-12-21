@@ -48,7 +48,7 @@ I configured Duo MFA for sign-in to the Windows Pro machine to learn how an addi
 
 ## Documentation
 
-- [Network configuration and topology](Network-Documentation/Network-Configuration.md)
+- [Active Directory](Docs/Active-Directory-and-User-Policies.md)
 - [DHCP configuration](Network-Documentation/DHCP-Configuration.md)
 - [Windows Server configuration](Windows-Server/Windows-Server-Configuration.md)
 - [Windows client configuration](Windows-Server/Windows-Client-Configuration.md)
