@@ -49,11 +49,10 @@ I configured Duo MFA for sign-in to the Windows Pro machine to learn how an addi
 ## Documentation
 
 - [Active Directory](Docs/Active-Directory-and-User-Policies.md)
-- [DHCP configuration](Network-Documentation/DHCP-Configuration.md)
-- [Windows Server configuration](Windows-Server/Windows-Server-Configuration.md)
-- [Windows client configuration](Windows-Server/Windows-Client-Configuration.md)
-- [Active Directory and user account policy notes](Active-Directory-and-Group-Policy/Active-Directory-and-User-Policies.md)
-- [PowerShell command reference](PowerShell/PowerShell-Commands.md)
+- [DHCP configuration](Docs/DHCP-Configuration.md)
+- [Network Config](Docs/Network-Configuration.md)
+- [Windows Client configuration](Docs/Windows-Client-Configuration.md)
+- [Windows Server configuration](Docs/Windows-Server-Configuration.md)
 
 ## Screenshots and evidence
 
