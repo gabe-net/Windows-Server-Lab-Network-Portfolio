@@ -30,7 +30,7 @@ The upstream/main-office network is intentionally not documented. Only lab-side 
 
 ## Network topology
 
-![Sanitized lab network topology](Network-Documentation/network-topology.webp)
+![Sanitized lab network topology](Images/network-topology-no-main-router-ip.webp)
 
 ## What I explored
 
